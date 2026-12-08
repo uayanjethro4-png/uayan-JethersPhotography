@@ -490,6 +490,30 @@ body {
   text-align: left;
 }
 
+/* portfolio categories */
+.portfolio-category {
+  margin-top: 56px;
+  text-align: left;
+}
+
+.portfolio-category:first-child {
+  margin-top: 0;
+}
+
+.portfolio-section .category-title {
+  display: inline-block;
+  margin: 0;
+  padding-bottom: 8px;
+  font-size: 30px;
+  font-weight: 400;
+  color: #0B1320;
+  border-bottom: 2px solid #2563EB;
+}
+
+.portfolio-category .portfolio-grid {
+  margin-top: 24px;
+}
+
 /* adjust sa screen sa devices */
 @media (max-width: 900px) {
   .services-grid {

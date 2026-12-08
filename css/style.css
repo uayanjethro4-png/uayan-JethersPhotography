@@ -75,6 +75,12 @@
   letter-spacing: 2px;
 }
 
+.hero .cta-button {
+  align-self: center;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
 .intro-section {
   padding: 80px 0;
   background-color: #F8FAFC;

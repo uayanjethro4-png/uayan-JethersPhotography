@@ -548,9 +548,9 @@ body {
 
 /* Footer Bar */
 .site-footer {
-  background-color: #0B1320;
-  border-top: 1px solid #475569;
-  color: #F8FAFC;
+  background-color: #F8FAFC;
+  border-top: 2px solid #2563EB;
+  color: #0B1320;
   text-align: center;
   padding: 32px 20px;
   font-family: Arial, sans-serif;
